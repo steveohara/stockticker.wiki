@@ -28,8 +28,8 @@ All data is stored in the Windows Registry so if you want to use the backup/rest
 feature from the Settings dialog, you will need to run the application with 
 Administrator privileges.
 
-There are 4 fundamental dialogs that you cn use in the application;
-* **Ticker Bar** - where a sumary of your symbols is shown
-* **Settings** - where you can set general display characteristics
-* **Symbols** - where you manage your symbols, display, currency etc.
-* **Preview** - the summary that shows when you hover over a symbol
+There are 4 fundamental dialogs that you can use in the application;
+* **[Ticker Bar](https://github.com/steveohara/stockticker/wiki/Ticker-Bar)** - where a summary of your symbols is shown
+* **[Settings](https://github.com/steveohara/stockticker/wiki/Settings)** - where you can set general display characteristics
+* **[Symbols](https://github.com/steveohara/stockticker/wiki/Symbols)** - where you manage your symbols, display, currency etc.
+* **[Preview](https://github.com/steveohara/stockticker/wiki/Preview)** - the summary that shows when you hover over a symbol
