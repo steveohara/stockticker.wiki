@@ -40,7 +40,7 @@ place where you can back/restore all your data.
 ### API Keys
 Tokens for each of the stock price providers that you have purchased a license for.
 
-You can enter multiple (if you hve multiple subscriptions) and the ticker 
+You can enter multiple (if you have multiple subscriptions) and the ticker 
 will try them all in the order shown on the screen.
 
 ## Backup & Restore
