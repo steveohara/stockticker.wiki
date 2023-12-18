@@ -35,7 +35,7 @@ Tokens for each of the stock price providers that you have purchased a license f
 You can enter multiple (if you hve multiple subscriptions) and the ticker 
 will try them all in the order shown on the screen.
 
-### Backup & Restore
+## Backup & Restore
 The Backup button allows you to save all your settings and symbols to a file.  
 The Restore button will allow you to bring back settings from a backup file - 
 this completely overwrites any previous settings.
