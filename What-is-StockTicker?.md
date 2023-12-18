@@ -1,4 +1,4 @@
-This is a Windows application that runs as a very simple, non-invasive 
+StockTicker is a Windows application that runs as a very simple, non-invasive 
 ticker bar on your screen. You can add as many symbols as you like, set alarms, summarise your portfolio etc.
 
 The app requires a source of data and at one time, that source was solely the free Yahoo finance API
