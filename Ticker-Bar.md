@@ -48,6 +48,6 @@ but if you double click on the graph it will show you the past week.
 * **Run at Startup** - Click this option and the application will be added to your Startup programmes so that it runs automatically every time you start Windows.
 * **Help** - Show this User Guide
 * **About** - Show the version number etc
-* **Check for new version** - Checks the Pivotal server for any new versions that might have been made available
+* **Check for new version** - Checks the Pivotal server for any new versions that might have been made available (not working currently :()
 * **Exit** - Close and exit the ticker
 
