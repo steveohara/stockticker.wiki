@@ -7,7 +7,7 @@ shares you bought. Multiple trades of the same symbol are combined in the ticket
 it and it's handy to never delete trades, just disable them. That gives you a pretty neat
 history of your activities.
 
-You can set how you want to display the symbol, what currenty it was purchased in etc. and 
+You can set how you want to display the symbol, what currently it was purchased in etc. and 
 whether you want to see the daily changes in the form of percentage, value arrows. 
 
 ![image](./images/symbols.png)
