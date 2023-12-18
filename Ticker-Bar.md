@@ -1,11 +1,12 @@
-![image](./images/tickerbar.png)
-
+## Main Display Window
 This is the main display area. It can be dragged anywhere on any screen, expanded by dragging the sizer
-handles at the left/right ends and foms the main jumping off point for all other
+handles at the left/right ends and forms the main jumping off point for all other
 dialogs.
 
-Right mouse click anywhere on the bar and it will show you the avialable options; Settings,
+Right mouse click anywhere on the bar and it will show you the available options; Settings,
 Symbols, Refresh etc. 
+
+![image](./images/tickerbar.png)
 
 The ticket bar is divided into 2 sections, the contents of which are adjustable 
 using the Settings;
@@ -35,7 +36,7 @@ from the price you paid.
 of the stock with ggraph of past performance. The graph shows by default the current day
 but if you double click on the graph it will show you the past week.
 
-### Right-Click Menu
+## Right-Click Menu
 ![image](./images/menu.png)
 
 * **Edit Symbols** - How you add symbols to display** - see Editing Symbols
