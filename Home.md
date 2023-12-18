@@ -27,3 +27,9 @@ in the Settings dialog and also when you enter your trade in the Symbols form.
 All data is stored in the Windows Registry so if you want to use the backup/restore
 feature from the Settings dialog, you will need to run the application with 
 Administrator privileges.
+
+There are 4 fundamental dialogs that you cn use in the application;
+* **Ticker Bar** - where a sumary of your symbols is shown
+* **Settings** - where you can set general display characteristics
+* **Symbols** - where you manage your symbols, display, currency etc.
+* **Preview** - the summary that shows when you hover over a symbol
