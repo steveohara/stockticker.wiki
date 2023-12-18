@@ -3,7 +3,7 @@ This is the main display area. It can be dragged anywhere on any screen, expande
 handles at the left/right ends and forms the main jumping off point for all other
 dialogs.
 
-Right mouse click anywhere on the bar and it will show you the available options; Settings,
+Right mouse click anywhere on the bar, and it will show you the available options; Settings,
 Symbols, Refresh etc. 
 
 ![image](./images/tickerbar.png)
@@ -31,10 +31,9 @@ current value, the price you paid for it and the variation as a percentage can
 all be displayed along with a colour to indicate whether the stock is up or down 
 from the price you paid. 
 * If there are more symbols than can be displayed, then this area will scroll to accommodate them all. 
-* Double clicking on a symbol launches the symbol in Yahoo Finance. 
-* If you hover over a symbol, a preview of that symbol will popup that gives you a summary 
-of the stock with ggraph of past performance. The graph shows by default the current day
-but if you double click on the graph it will show you the past week.
+* Double-clicking on a symbol launches the symbol in Yahoo Finance. 
+* If you hover over a symbol, a preview of that symbol will pop up that gives you a [summary 
+of the stock](https://github.com/steveohara/stockticker/wiki/Preview) with graph of past performance.
 
 ## Right-Click Menu
 ![image](./images/menu.png)
@@ -49,6 +48,6 @@ but if you double click on the graph it will show you the past week.
 * **Run at Startup** - Click this option and the application will be added to your Startup programmes so that it runs automatically every time you start Windows.
 * **Help** - Show this User Guide
 * **About** - Show the version number etc
-* **Check for new version** - Checks the Pivotal server for any new versions that might have been made available (not working currently :grimacing:)
+* **Check for new version** - Checks the Pivotal server for any new versions that might have been made available (not working :grimacing:)
 * **Exit** - Close and exit the ticker
 

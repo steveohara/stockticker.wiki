@@ -1,4 +1,4 @@
-StockTicker is a Windows application that runs as a very simple, non-invasive 
+StockTicker is a Windows application that runs as a simple, non-invasive 
 ticker bar on your screen. You can add as many symbols as you like, set alarms, summarise your portfolio etc.
 
 The app requires a source of data and at one time, that source was solely the free Yahoo finance API
@@ -14,7 +14,7 @@ that delivered 15 minute delayed quotes. That service has long since been retire
 It tries all of these providers (those that you have a key for or are free) in this order
 until it has price information for your symbol.
 
-Many of these providers support exchanges outside of the US but the trick is to formulate your 
+Many of these providers support exchanges outside the US but the trick is to formulate your 
 symbol to indicate the required exchange e.g. British Telecom is listed on the London
 Stock Exchange so the ticker symbol is `BT-A.L`
 
