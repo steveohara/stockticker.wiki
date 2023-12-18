@@ -1,6 +1,6 @@
 ## Settings Dialog
 
-This allows you to set the colours and the behaviour of the ticker bar and is also the
+This allows you to set the colours and the behaviour of the ticker bar and its also the
 place where you can back/restore all your data.
 
 ![image](./images/settings.png)
