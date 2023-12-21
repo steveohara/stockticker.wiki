@@ -4,14 +4,16 @@ StockTicker is a Windows application that runs as a simple, non-invasive
 ticker bar on your screen. You can add as many symbols as you like, set alarms, summarise your portfolio etc.
 
 The app requires a source of data and at one time, that source was solely the free Yahoo finance API
-that delivered 15 minute delayed quotes. That service has long since been retired (it still attempts to use nevertheless, just in case Yahoo have a change of heart) so now the app expects that you've got a license key for one or more of the supported providers;
+that delivered 15 minute delayed quotes. That service has long since become unreliable (it still attempts to use nevertheless, 
+just in case Yahoo have a change of heart) so now the app expects that you've got a license key for one or more of 
+the supported providers;
 
 * [IEX](https://cloud.iexapis.com), 
-* [Yahoo](https://query2.finance.yahoo.com) (free),
-* [Reuters](https://in.reuters.com) (free),
 * [AlphaVantage](https://www.alphavantage.co), 
 * [TwelveData](https://api.twelvedata.com), 
 * [MarketStack](http://api.marketstack.com).
+* [Yahoo](https://query2.finance.yahoo.com) (free),
+* [Reuters](https://in.reuters.com) (free),
 
 It tries all of these providers (those that you have a key for or are free) in this order
 until it has price information for your symbol.
@@ -20,8 +22,9 @@ Many of these providers support exchanges outside the US but the trick is to for
 symbol to indicate the required exchange e.g. British Telecom is listed on the London
 Stock Exchange so the ticker symbol is `BT-A.L`
 
-Currency conversion is carried out using data from the free service 
-[ExchangeRate-API](https://www.exchangerate-api.com)
+Currency conversion is carried out using data from the following services, in this order; 
+[ExchangeRate-API](https://www.exchangerate-api.com) (free),
+[FreeCurrency-API](https://app.freecurrencyapi.com)
 
 All data is shown summarised in both your local currency and in the traded currency. These are set 
 in the Settings dialog and also when you enter your trade in the Symbols form.
