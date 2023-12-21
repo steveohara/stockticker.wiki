@@ -9,7 +9,7 @@ place where you can back/restore all your data.
 | Setting           | Description                                                                                                                                                                                                                                                                                                                                                                              |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Proxy Server**  | If you have to use a proxy server to access the outside world (perhaps you are accessing Yahoo from within a corporation), then you can specify the proxy address here.  The address can be a fully qualified domain name e.g. www.myproxy.com or an IP address e.g. 192.168.0.1  The address must also have the port number on the end e.g. www.myproxy.com:8989, 192.168.0.1:3180 etc. |
-| **Update Every**  | This governs how often the ticker checks for changes to values on the Yahoo web site. The minimum value is 1 and the maximum 30.                                                                                                                                                                                                                                                         |
+| **Update Every**  | This governs how often the ticker checks for changes to values from the price providers. The minimum value is 1 and the maximum 30.                                                                                                                                                                                                                                                         |
 | **Always on top** | If checked (default), the ticker will float over the top of all other windows.                                                                                                                                                                                                                                                                                                           |
 
 ### Colours, Fonts & Sounds
@@ -40,7 +40,7 @@ place where you can back/restore all your data.
 ### API Keys
 Tokens for each of the stock price providers that you have purchased a license for.
 
-You can enter multiple (if you hve multiple subscriptions) and the ticker 
+You can enter multiple (if you have multiple subscriptions) and the ticker 
 will try them all in the order shown on the screen.
 
 ## Backup & Restore
