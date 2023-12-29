@@ -22,9 +22,10 @@ Many of these providers support exchanges outside the US but the trick is to for
 symbol to indicate the required exchange e.g. British Telecom is listed on the London
 Stock Exchange so the ticker symbol is `BT-A.L`
 
-Currency conversion is carried out using data from the following services, in this order; 
-[ExchangeRate-API](https://www.exchangerate-api.com) (free),
-[FreeCurrency-API](https://app.freecurrencyapi.com)
+Currency conversion is carried out using data from the following services, in this order (assuming you have keys); 
+[IEXCloud](https://iexcloud.io),
+[FreeCurrency-API](https://app.freecurrencyapi.com),
+[ExchangeRate-API](https://www.exchangerate-api.com) (free)
 
 All data is shown summarised in both your local currency and in the traded currency. These are set 
 in the Settings dialog and also when you enter your trade in the Symbols form.
