@@ -3,10 +3,9 @@
 StockTicker is a Windows application that runs as a simple, non-invasive 
 ticker bar on your screen. You can add as many symbols as you like, set alarms, summarise your portfolio etc.
 
-The app requires a source of data and at one time, that source was solely the free Yahoo finance API
-that delivered 15 minute delayed quotes. That service has long since become unreliable (it still attempts to use nevertheless, 
-just in case Yahoo have a change of heart) so now the app expects that you've got a license key for one or more of 
-the supported providers;
+The app requires a source(s) of data and at one time, that source was solely the free Yahoo Finance API
+that delivered 15 minute delayed quotes. That service has become unreliable (StockTicker still attempts to use nevertheless, 
+just in case) so the app tries other sources too, some require you to go and get a license key;
 
 * [IEX](https://cloud.iexapis.com), 
 * [AlphaVantage](https://www.alphavantage.co), 
@@ -20,7 +19,8 @@ until it has price information for your symbol.
 
 Many of these providers support exchanges outside the US but the trick is to formulate your 
 symbol to indicate the required exchange e.g. British Telecom is listed on the London
-Stock Exchange so the ticker symbol is `BT-A.L`
+Stock Exchange so the ticker symbol is `BT-A.L` where the `.L` is signifying the LSE. For all other symbols, the
+name as found on Yahoo Finance/Google etc. will work fine.
 
 Currency conversion is carried out using data from the following services, in this order (assuming you have keys); 
 [IEXCloud](https://iexcloud.io),
@@ -29,10 +29,6 @@ Currency conversion is carried out using data from the following services, in th
 
 All data is shown summarised in both your local currency and in the traded currency. These are set 
 in the Settings dialog and also when you enter your trade in the Symbols form.
-
-All data is stored in the Windows Registry so if you want to use the backup/restore
-feature from the Settings dialog, you will need to run the application with 
-Administrator privileges.
 
 There are 4 fundamental dialogs that you can use in the application;
 * **[Ticker Bar](https://github.com/steveohara/stockticker/wiki/Ticker-Bar)** - where a summary of your symbols is shown
