@@ -51,6 +51,10 @@ this completely overwrites any previous settings.
 **Note**:- 
 
 All your settings and symbols are actually stored in the Windows Registry 
-under the key `HKEY_LOCAL_MACHINE\SOFTWARE\Pivotal\StockTicker` and the 
-backup/restore files are .REG files
+under the key `HKEY_USERS\S-1-5-21-1643697016-593562206-3689861588-1001\SOFTWARE\Classes\VirtualStore\MACHINE\SOFTWARE\WOW6432Node\Pivotal\StockTicker`.
+If you want to know why that is, do a bit of Googling to find where Microsoft talk about the 'Virtualized Registry' concept and what
+that means for registry setting of 32bit applications etc.
+
+Backup/restore files are in fact .REG files but you should not use those directly with RegEdit, always use StockTicker to backup/reload the files
+otherwise you will run into issues of permissions and just plain putting the data in the wrong place.
 
