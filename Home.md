@@ -12,6 +12,7 @@ the supported providers;
 * [AlphaVantage](https://www.alphavantage.co), 
 * [TwelveData](https://api.twelvedata.com), 
 * [MarketStack](http://api.marketstack.com).
+* [Finnhub](http://finnhub.io).
 * [Yahoo](https://query2.finance.yahoo.com) (free),
 * [Reuters](https://in.reuters.com) (free),
 

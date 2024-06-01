@@ -51,6 +51,6 @@ this completely overwrites any previous settings.
 **Note**:- 
 
 All your settings and symbols are actually stored in the Windows Registry 
-under the key `HKEY_LOCAL_MACHINE\SOFTWARE\Pivotal\StockTicker` and the 
+under the key `HKEY_CURRENT_USER\SOFTWARE\Pivotal\StockTicker` and the 
 backup/restore files are .REG files
 
