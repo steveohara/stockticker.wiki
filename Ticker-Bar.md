@@ -49,5 +49,9 @@ of the stock](https://github.com/steveohara/stockticker/wiki/Preview) with graph
 * **Help** - Show this User Guide
 * **About** - Show the version number etc
 * **Check for new version** - Checks the Pivotal server for any new versions that might have been made available (not working :grimacing:)
+* **Export**
+  * **Export to CSV (All)** - Exports all, including historic disabled symbols, stock trades/values to a CSV file
+  * **Export to CSV (live)** - Exports only the enabled (live) symbols stock values to a CSV file
+  * **Export to CSV (summarised)** - Exports only the enabled (live) symbols as summarised stock values to a CSV file
 * **Exit** - Close and exit the ticker
 

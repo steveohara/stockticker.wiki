@@ -51,6 +51,7 @@ this completely overwrites any previous settings.
 **Note**:- 
 
 All your settings and symbols are actually stored in the Windows Registry 
-under the key `HKEY_CURRENT_USER\SOFTWARE\Pivotal\StockTicker` and the 
-backup/restore files are .REG files
+under the key `HKEY_CURRENT_USER\SOFTWARE\Pivotal\StockTicker`
 
+Backup/restore files are in fact .REG files but you should not use those directly with RegEdit, always use StockTicker to backup/reload the files
+otherwise you will run into issues of permissions and just plain putting the data in the wrong place.
