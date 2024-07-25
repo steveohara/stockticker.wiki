@@ -21,6 +21,4 @@ doesn't require anything that isn't already embedded in Windows.
 
 All you need to do is download the executable from the `releases` folder and run it.
 
-You will need to run it as Administrator if you want to save/restore your data and settings. This is because 
-the app calls the shell `regdit` executable to do the heavy lifting and that elevated privileges. 
 
