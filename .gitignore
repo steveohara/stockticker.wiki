@@ -1,0 +1,19 @@
+# General
+# Intellij
+.idea/
+*.iml
+*.iws
+*.ids
+*.ipr
+*.db
+
+# Mac
+.DS_Store
+
+# Maven
+target/
+bin/
+out/
+
+# Vagrant
+.vagrant/
