@@ -9,9 +9,10 @@ just in case) so the app tries other sources too, some require you to go and get
 
 * [IEX](https://cloud.iexapis.com), 
 * [AlphaVantage](https://www.alphavantage.co), 
-* [TwelveData](https://api.twelvedata.com), 
 * [MarketStack](http://api.marketstack.com).
+* [TwelveData](https://api.twelvedata.com), 
 * [Finnhub](http://finnhub.io).
+* [Tiingo](http://tiingo.com).
 * [Yahoo](https://query2.finance.yahoo.com) (free),
 * [Reuters](https://in.reuters.com) (free),
 

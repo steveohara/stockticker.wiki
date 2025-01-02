@@ -7,6 +7,6 @@ Hover over a stock symbol in the [Ticker Bar](https://github.com/steveohara/stoc
 If you double-click on the chart, the display flips between showing day and week.
 
 The right hand panel shows a summary of the current status of your stock including the exchange
-rate that was used to calculate the value if the stock s not in your home currency.
+rate that was used to calculate the value if the stock is not in your home currency.
 
-At the bottom, the timestamp that the prices was last retrieved/calculated is shown.
+The timestamp that the prices was last retrieved/calculated is shown at the bottom of the summary.

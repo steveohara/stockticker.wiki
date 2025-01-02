@@ -8,7 +8,7 @@ Symbols, Refresh etc.
 
 ![image](./images/tickerbar.png)
 
-The ticket bar is divided into 2 sections, the contents of which are adjustable 
+The ticker bar is divided into 2 sections, the contents of which are adjustable 
 using the Settings;
 
 ### Summary
@@ -39,18 +39,18 @@ of the stock](https://github.com/steveohara/stockticker/wiki/Preview) with graph
 ![image](./images/menu.png)
 
 * **Edit Symbols** - How you add symbols to display** - see Editing Symbols
-* **Edit Settings** - Where you change the look and feel of your display and what to display in the summary area** - see Editing Settings
-* **Font Size** - This is where you can change the font size used by the ticker** - I've provided what I think is a small but decent sent of sizes to choose from that will work for everyone.
+* **Edit Settings** - Where you change the look and feel of your display and what to display in the summary area - see Editing Settings
+* **Font Size** - This is where you can change the font size used by the ticker - I've provided what I think is a small but decent set of sizes to choose from that will work for everyone.
 * **Scroll** - This is the speed with which you want the scrolling area to whizz past you.  In actual fact, I stretch my display out so that it never scrolls, I find it too distracting if there is something continually moving on the screen.
 * **Dock** - This allows you to Dock the application to the top or bottom of the Desktop.  This means that any other windows that are maximised will never overlap the ticker display.  To undock the display, either select "No Docking" or simply drag the ticker away from an edge and the docking is automatically removed.
-* **Refresh** - Don't want to wait for the display to refresh itself?  Click this to get the current prices immediately.  The ticker will automatically refresh the data every 30 seconds.
-* **Keep the ticker on top of other windows** - Ensures that the ticker is never overlapped by other applications 
+* **Refresh** - Don't want to wait for the display to refresh itself?  Click this to get the current prices immediately.  (The ticker automatically refreshes the data every 30 seconds)
+* **Keep the ticker on top of other windows** - Ensures that the ticker is never obscured by other applications 
 * **Run at Startup** - Click this option and the application will be added to your Startup programmes so that it runs automatically every time you start Windows.
 * **Help** - Show this User Guide
 * **About** - Show the version number etc
 * **Check for new version** - Checks the Pivotal server for any new versions that might have been made available (not working :grimacing:)
 * **Export**
-  * **Export to CSV (All)** - Exports all, including historic disabled symbols, stock trades/values to a CSV file
+  * **Export to CSV (All)** - Exports all symbols, including historic and disabled symbols, stock trades/values to a CSV file
   * **Export to CSV (live)** - Exports only the enabled (live) symbols stock values to a CSV file
   * **Export to CSV (summarised)** - Exports only the enabled (live) symbols as summarised stock values to a CSV file
 * **Exit** - Close and exit the ticker

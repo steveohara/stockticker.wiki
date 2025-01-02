@@ -3,7 +3,7 @@ Nothing, nada, zip, totally free and without copyright - do with it whatever you
 If you like the ticker, just add a comment in GitHub.
 
 #### What platforms does it run on?
-It's written in VB6 which means that it's Windows only - I developed it on XP, but it will run on anything from Win98 upwards, including Vista/7/8/10/11.
+It's written in VB6 which means that it's Windows only - I developed it on XP back in the dark ages, but it will run on anything from Win98 upwards, including Vista/7/8/10/11.
 
 #### How do I get an enhancement/fix made?
 Ask a question via the GitHub Issues section.  I'll take a look at it and if I can and want to do it, I'll make the change and update the app here.
