@@ -19,4 +19,4 @@ doesn't require anything that isn't already embedded in Windows.
 ### How to Install
 **The simple truth is, that in 2023, you don't need to install anything!**
 
-All you need to do is download the executable from the `releases` folder and run it.
+All you need to do is download the executable from the [releases](https://github.com/steveohara/stockticker/tree/master/releases){:target="_blank" rel="noopener"} folder and run it.
